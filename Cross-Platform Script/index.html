@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <h1>Lamborghini ni Sayson Dashboard</h1>
+    <div class="display">
+      <div class="display-item">
+        <span class="label">Engine:</span>
+        <span class="value" id="engine">OFF</span>
+      </div>
+      <div class="display-item">
+        <span class="label">Speed:</span>
+        <span class="value" id="speed">0 km/h</span>
+      </div>
+      <div class="display-item">
+        <span class="label">Fuel:</span>
+        <span class="value" id="fuel">100%</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">Start Engine</button>
+      <button id="stopBtn">Stop Engine</button>
+      <button id="accelerateBtn">Accelerate</button>
+      <button id="refuelBtn">Refuel</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
